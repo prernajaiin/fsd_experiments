@@ -1,0 +1,37 @@
+GIT AND GITHUB COMMANDS
+
+1. Configure username:
+git config --global user.name "Your Name"
+
+2. Configure email:
+git config --global user.email "your-email@gmail.com"
+
+3. Initialize repository:
+git init
+
+4. Check status:
+git status
+
+5. Add files:
+git add .
+
+6. Commit changes:
+git commit -m "First commit"
+
+7. Rename branch:
+git branch -M main
+
+8. Connect GitHub repository:
+git remote add origin REPOSITORY-URL
+
+9. Upload files:
+git push -u origin main
+
+10. View commit history:
+git log
+
+11. Download latest changes:
+git pull
+
+12. Clone repository:
+git clone REPOSITORY-URL
