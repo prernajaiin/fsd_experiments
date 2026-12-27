@@ -1,0 +1,9 @@
+{
+  "name": "experiment-08-mongodb-crud",
+  "version": "1.0.0",
+  "description": "MongoDB CRUD Operations",
+  "main": "operations.js",
+  "scripts": {
+    "start": "mongosh --file operations.js"
+  }
+}
