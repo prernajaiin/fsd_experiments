@@ -1,0 +1,9 @@
+{
+  "name": "experiment-03-http-server",
+  "version": "1.0.0",
+  "description": "Basic HTTP Server using Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
