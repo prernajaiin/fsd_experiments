@@ -1,0 +1,9 @@
+{
+  "name": "experiment-07-mongodb-setup",
+  "version": "1.0.0",
+  "description": "MongoDB Database Setup",
+  "main": "setup.js",
+  "scripts": {
+    "start": "mongosh --file setup.js"
+  }
+}
