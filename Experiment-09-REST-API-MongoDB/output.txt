@@ -1,0 +1,44 @@
+EXPERIMENT 9: REST API USING EXPRESS.JS AND MONGODB
+
+Output:
+
+VS Code Terminal:
+
+MongoDB Connected Successfully
+Server running at http://localhost:3000
+
+1. GET Request – /students
+
+[
+  {
+    "_id": "675a12345678901234567890",
+    "name": "Prerna",
+    "branch": "ECE",
+    "year": 2
+  }
+]
+
+2. POST Request – /students
+
+{
+  "name": "Anjali",
+  "branch": "ECE",
+  "year": 2
+}
+
+3. PUT Request – /students/675a12345678901234567890
+
+{
+  "name": "Prerna Jain",
+  "branch": "ECE",
+  "year": 2
+}
+
+4. DELETE Request – /students/675a12345678901234567890
+
+{
+  "message": "Student deleted successfully"
+}
+
+Result:
+A REST API was successfully created using Express.js and MongoDB to perform Create, Read, Update and Delete operations on student records.
