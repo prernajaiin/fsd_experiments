@@ -1,0 +1,24 @@
+EXPERIMENT 10: GIT AND GITHUB
+
+Output:
+
+Commands Executed:
+
+1. git status
+   Displays the current repository status.
+
+2. git add .
+   Adds files to the staging area.
+
+3. git commit -m "Add Experiment 10"
+   Saves changes in the local repository.
+
+4. git push
+   Uploads committed files to GitHub.
+
+5. git log
+   Displays commit history.
+
+Result:
+
+Git commands were successfully executed and the project files were uploaded to GitHub repository.
