@@ -1,0 +1,33 @@
+EXPERIMENT 6: CREATING HTML PAGES USING EXPRESS.JS
+
+Output:
+
+VS Code Terminal:
+
+Server running at http://localhost:3000
+
+Browser Output:
+
+1. Home Page
+
+Welcome to My Website
+
+This is the Home Page created using Express.js.
+
+About
+Contact
+
+2. About Page
+
+About Us
+
+This website is created using Node.js and Express.js.
+
+3. Contact Page
+
+Contact Us
+
+Email: example@gmail.com
+
+Result:
+HTML pages were successfully created and served using Express.js.
