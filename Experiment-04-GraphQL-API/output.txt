@@ -1,0 +1,41 @@
+EXPERIMENT 4: GRAPHQL API USING NODE.JS
+
+Output:
+
+VS Code Terminal:
+
+GraphQL Server running at http://localhost:4000/graphql
+
+GraphQL Query:
+
+{
+  hello
+  getStudents {
+    id
+    name
+    branch
+  }
+}
+
+Response:
+
+{
+  "data": {
+    "hello": "Welcome to GraphQL API!",
+    "getStudents": [
+      {
+        "id": 1,
+        "name": "Prerna",
+        "branch": "ECE"
+      },
+      {
+        "id": 2,
+        "name": "Rahul",
+        "branch": "CSE"
+      }
+    ]
+  }
+}
+
+Result:
+A GraphQL API was successfully created using Node.js, Express and GraphQL to retrieve student details.
