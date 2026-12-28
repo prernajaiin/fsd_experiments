@@ -1,0 +1,13 @@
+EXPERIMENT 1: NODE.JS EVENT LOOP
+
+Output:
+
+1. Program Started
+2. Synchronous Code
+Hello! Event received.
+5. Program Ended
+3. Promise Callback
+4. Timer Callback
+
+Result:
+The Node.js Event Loop was successfully studied using synchronous code, Promises, timers, and EventEmitter.
