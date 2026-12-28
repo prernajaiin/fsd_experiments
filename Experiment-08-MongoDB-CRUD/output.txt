@@ -1,0 +1,40 @@
+EXPERIMENT 8: MONGODB CRUD OPERATIONS
+
+Output:
+
+Student records inserted successfully!
+
+All Student Records:
+
+[
+  { id: 1, name: 'Prerna', branch: 'ECE', year: 2 },
+  { id: 2, name: 'Rahul', branch: 'CSE', year: 2 },
+  { id: 3, name: 'Aman', branch: 'IT', year: 2 },
+  { id: 4, name: 'Anjali', branch: 'ECE', year: 2 },
+  { id: 5, name: 'Rohit', branch: 'CSE', year: 2 }
+]
+
+Student record updated successfully!
+
+Updated Student Record:
+
+{
+  id: 4,
+  name: 'Anjali Sharma',
+  branch: 'ECE',
+  year: 2
+}
+
+Student record deleted successfully!
+
+Final Student Records:
+
+[
+  { id: 1, name: 'Prerna', branch: 'ECE', year: 2 },
+  { id: 2, name: 'Rahul', branch: 'CSE', year: 2 },
+  { id: 3, name: 'Aman', branch: 'IT', year: 2 },
+  { id: 4, name: 'Anjali Sharma', branch: 'ECE', year: 2 }
+]
+
+Result:
+MongoDB CRUD operations (Create, Read, Update and Delete) were successfully performed using mongosh.
