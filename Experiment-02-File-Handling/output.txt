@@ -1,0 +1,13 @@
+EXPERIMENT 2: FILE HANDLING USING NODE.JS FS MODULE
+
+Output:
+
+File created successfully.
+File Content: Hello, Node.js!
+Data appended successfully.
+Updated Content: Hello, Node.js!
+File Handling using fs module.
+File deleted successfully.
+
+Result:
+File handling operations such as creating, reading, appending, and deleting files were successfully performed using the Node.js fs module.
