@@ -1,0 +1,36 @@
+EXPERIMENT 7: MONGODB DATABASE SETUP
+
+Output:
+
+Database and collection created successfully!
+
+Student records inserted successfully!
+
+Student Records:
+
+[
+  {
+    id: 1,
+    name: 'Prerna',
+    branch: 'ECE',
+    year: 2
+  },
+  {
+    id: 2,
+    name: 'Rahul',
+    branch: 'CSE',
+    year: 2
+  },
+  {
+    id: 3,
+    name: 'Aman',
+    branch: 'IT',
+    year: 2
+  }
+]
+
+Database Name: CollegeDB
+Collection Name: students
+
+Result:
+MongoDB database and students collection were successfully created, and student records were inserted using mongosh.
