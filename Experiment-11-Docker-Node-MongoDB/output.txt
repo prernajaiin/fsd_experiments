@@ -1,0 +1,30 @@
+EXPERIMENT 11: DOCKER WITH NODE.JS AND MONGODB
+
+Output:
+
+Docker containers started successfully.
+
+VS Code Terminal:
+
+Node.js application running on port 3000
+MongoDB Connected Successfully
+
+Browser Output:
+
+Node.js and MongoDB running with Docker!
+
+Students API:
+
+[]
+
+Docker Commands Executed:
+
+1. docker compose up --build
+   Builds and starts the containers.
+
+2. docker compose down
+   Stops and removes the containers.
+
+Result:
+
+Node.js and MongoDB were successfully configured and executed using Docker containers.
