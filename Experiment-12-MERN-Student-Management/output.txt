@@ -1,0 +1,40 @@
+EXPERIMENT 12: MERN STUDENT MANAGEMENT SYSTEM
+
+Output:
+
+Backend Terminal:
+
+MongoDB Connected
+Backend running at http://localhost:5000
+
+Frontend Terminal:
+
+VITE ready
+Local: http://localhost:5173/
+
+Browser Output:
+
+STUDENT MANAGEMENT SYSTEM
+
+Student Details:
+
+Name: Prerna
+Email: prerna@example.com
+Branch: ECE
+
+Student List:
+
+1. Prerna
+   prerna@example.com
+   ECE
+
+Operations Performed:
+
+1. Add Student – Student added successfully.
+2. View Student – Student details displayed.
+3. Edit Student – Student details updated.
+4. Delete Student – Student deleted successfully.
+
+Result:
+
+A Student Management System was successfully developed using MongoDB, Express.js, React.js and Node.js. CRUD operations were performed successfully.
