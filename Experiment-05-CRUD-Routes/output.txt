@@ -1,0 +1,45 @@
+EXPERIMENT 5: CRUD OPERATIONS USING EXPRESS.JS
+
+Output:
+
+Server running at http://localhost:3000
+
+1. GET Request – /students
+
+[
+  {
+    "id": 1,
+    "name": "Prerna",
+    "branch": "ECE"
+  },
+  {
+    "id": 2,
+    "name": "Rahul",
+    "branch": "CSE"
+  }
+]
+
+2. POST Request – /students
+
+{
+  "id": 3,
+  "name": "Anjali",
+  "branch": "ECE"
+}
+
+3. PUT Request – /students/3
+
+{
+  "id": 3,
+  "name": "Anjali Sharma",
+  "branch": "ECE"
+}
+
+4. DELETE Request – /students/3
+
+{
+  "message": "Student deleted successfully"
+}
+
+Result:
+GET, POST, PUT and DELETE operations were successfully implemented using Express.js.
